@@ -409,9 +409,10 @@ Localização. Na faixa valem rótulos curtos (`.rotulo-curto`); nos blocos do
 desktop, os longos (`.rotulo-longo`: "Como é a consulta", "Perguntas
 frequentes", "Localização e contato"). Abaixo do título fica só o botão
 "Agendar consulta" (`nav.atalhos`), e a foto de jaleco cresceu
-(`height:clamp(240px,46svh,460px)`, `object-position:50% 20%`) para mostrar
-até a cintura. O botão de agendar segue na primeira tela em 390 × 664,
-375 × 667 e 360 × 640. No HTML, os cinco `li.ir` estão em `nav.menu-inicio`;
+(`height:clamp(200px,34svh,420px)`, `object-position:50% 20%`). O
+subtítulo ("Investigação cuidadosa…") vem logo abaixo do título e antes do
+botão (pedido do Caio). O botão de agendar, com o próximo horário, segue na
+primeira tela em 390 × 664, 375 × 667 e 360 × 640; em 320 × 568 fica abaixo. No HTML, os cinco `li.ir` estão em `nav.menu-inicio`;
 como as duas listas são subgrades da grade do herói no desktop, o desktop não
 mudou (conferido pixel a pixel em 1366 × 800). O texto acima sobre "três
 atalhos" descreve a versão anterior.
@@ -562,8 +563,8 @@ Regras combinadas em dezembro de 2026, depois de uma revisão completa do site:
   Paulo/SP.", se faltar espaço).
 - **"Reumatologista" escrito no texto visível,** não só no título da aba: no
   título da primeira tela ("Reumatologista focado na sua saúde e qualidade de
-  vida.", com "Reumatologista" sozinho na primeira linha, em mel, no lugar do
-  antigo rótulo), no título de Quando procurar ("Quando procurar um
+  vida.", com "Reumatologista" sozinho na primeira linha, na mesma cor do
+  resto; substituiu o antigo rótulo), no título de Quando procurar ("Quando procurar um
   reumatologista"), no subtítulo da marca ("Reumatologia · Doenças autoimunes
   e saúde osteomuscular") e no registro do rodapé.
 - **Cada lugar com um nome só,** o do menu: Formação, Quando procurar, Como é

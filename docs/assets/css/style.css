@@ -240,9 +240,9 @@ h2.rotulo{margin-top:0}
 }
 .heroi__grade{display:grid;grid-template-columns:1.1fr .9fr;gap:76px;align-items:center}
 .heroi h1{margin-bottom:.4em;text-wrap:balance}
-/* "Reumatologista" sozinho na primeira linha, em mel: faz o papel do antigo
-   rótulo e evita quebras como "sua / saúde" no meio da frase. */
-.heroi__especialidade{display:block;color:var(--ouro)}
+/* "Reumatologista" sozinho na primeira linha: evita quebras como
+   "sua / saúde" no meio da frase. Mesma cor do resto do título (pedido do Caio). */
+.heroi__especialidade{display:block}
 .heroi__texto{font-size:var(--t-subtitulo);line-height:1.55;color:var(--tinta-media);max-width:52ch;margin-bottom:36px}
 .heroi__acoes{display:flex;flex-direction:column;align-items:flex-start;gap:14px;margin-bottom:42px}
 
@@ -866,12 +866,13 @@ a[href^="mailto:"],a[href^="tel:"]{overflow-wrap:anywhere}
   .heroi__grade{display:flex;flex-direction:column;align-items:stretch;gap:0}
   .heroi__grade > div:first-child{display:contents}
   .heroi__retrato{order:1;max-width:none;margin:0 -24px 18px}  /* anula a margem do .container */
-  .heroi h1{order:2;font-size:1.875rem;line-height:1.12;margin-bottom:12px}
+  .heroi h1{order:2;font-size:1.875rem;line-height:1.12;margin-bottom:10px}
   .atalhos{display:block;order:3}
   .menu-inicio{order:0;margin:0 -24px}  /* faixa de ponta a ponta, logo abaixo do cabeçalho */
   .menu-inicio{display:block;background:var(--branco);border-bottom:1px solid var(--linha)}
   .heroi .rotulo{order:4;margin:36px 0 10px;font-size:.8125rem}
-  .heroi__texto{order:5;margin:32px 0 24px}  /* o espaço que antes vinha do rótulo */
+  /* Subtítulo logo abaixo do título, antes do botão de agendar (pedido do Caio). */
+  .heroi__texto{order:2;margin:0 0 14px;font-size:.9375rem;line-height:1.45}
   .heroi__acoes{display:none}
   .atalhos__lista{gap:6px}
   .atalho__extra{display:none}  /* "Quando procurar" numa linha só: o botão de agendar cabe na primeira tela */
@@ -879,7 +880,7 @@ a[href^="mailto:"],a[href^="tel:"]{overflow-wrap:anywhere}
   .selos{order:6}
   /* Com só o botão de agendar abaixo do título, sobra lugar para a foto
      mostrar mais do corpo (até a cintura, no celular comum). */
-  .retrato{aspect-ratio:auto;height:clamp(240px,46svh,460px);border-radius:0}
+  .retrato{aspect-ratio:auto;height:clamp(200px,34svh,420px);border-radius:0}
   .retrato img{object-position:50% 20%}  /* foto de jaleco */
 }
 @media (max-width:560px){
