@@ -165,28 +165,6 @@
   }
   function esquecerAgenda() { try { sessionStorage.removeItem('agenda'); } catch (e) { /* nada */ } }
 
-  // Próximo horário livre no bloco "Agendar consulta" da inicial. Só depois
-  // da carga, para não atrasar a primeira tela; se falhar, o bloco fica como era.
-  var proximo = document.querySelector('[data-proximo]');
-  if (proximo) {
-    var mostrarProximo = function () {
-      buscarAgenda(false).then(function (r) {
-        var d = r.tipos.primeira && r.tipos.primeira.dias[0];
-        if (!d || !d.horas.length) { return; }
-        var p = d.data.split('-').map(Number);
-        var dia = new Date(p[0], p[1] - 1, p[2]);
-        var hoje = new Date(); hoje.setHours(0, 0, 0, 0);
-        var falta = Math.round((dia - hoje) / 86400000);
-        var nomes = ['domingo', 'segunda', 'terça', 'quarta', 'quinta', 'sexta', 'sábado'];
-        var quando = falta === 0 ? 'hoje' : falta === 1 ? 'amanhã' : nomes[dia.getDay()] + ', ' + p[2] + '/' + p[1];
-        proximo.textContent = 'Próximo horário: ' + quando + ', às ' + d.horas[0].inicio.replace(/^0/, '').replace(':00', 'h');
-        proximo.hidden = false;
-      })['catch'](function () { /* sem horário à vista: o bloco fica só com o título */ });
-    };
-    if (document.readyState === 'complete') { setTimeout(mostrarProximo, 300); }
-    else { window.addEventListener('load', function () { setTimeout(mostrarProximo, 300); }); }
-  }
-
   // Agenda em etapas: tipo, dia e horário → dados → confirmação.
   (function () {
     var MESES = ['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];

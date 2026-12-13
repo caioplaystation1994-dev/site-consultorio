@@ -157,8 +157,7 @@
   <section class="heroi" id="topo">
     <div class="container heroi__grade">
       <div>
-        <span class="rotulo">Reumatologista</span>
-        <h1>Você não é apenas um conjunto de sintomas ou exames.</h1>
+        <h1><span class="heroi__especialidade">Reumatologista</span> focado na sua saúde e qualidade de vida.</h1>
         <p class="heroi__texto">
           Investigação cuidadosa e acompanhamento de perto para ajudar você a viver melhor.
         </p>
@@ -192,48 +191,36 @@
         </div>
       </div>
 
-      <!-- Atalhos da primeira tela. No celular, o herói vira uma coluna
-           única (foto, título e estes três botões) que cabe na primeira tela.
-           No desktop, os seis atalhos (estes e os do menu logo depois) viram os
-           blocos da grade do herói: cada <li class="ir ir--…"> tem o seu
-           lugar. Ver "Atalhos" e "Herói do desktop" em style.css. -->
-      <nav class="atalhos" aria-label="Navegação rápida">
-        <ul class="atalhos__lista">
-          <li class="ir ir--sobre">
-            <a class="atalho" href="/sobre/">
-              <span class="atalho__icone" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c.8-4 3.8-6 7.5-6s6.7 2 7.5 6"/></svg></span>
-              <span class="atalho__texto">Formação</span>
-              <svg class="atalho__seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-            </a>
-          </li>
-          <li class="ir ir--atuacao">
-            <a class="atalho" href="/quando-procurar/">
-              <span class="atalho__icone" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.3a2.5 2.5 0 0 1 4.8.9c0 1.7-2.4 2.2-2.4 3.8"/><path d="M12 17.2v.1"/></svg></span>
-              <span class="atalho__texto">Quando procurar<span class="atalho__extra"> um reumatologista</span> <span class="atalho__sub">Dores persistentes, doenças autoimunes, artrose, gota e outras condições.</span></span>
-              <svg class="atalho__seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-            </a>
-          </li>
-          <li class="ir ir--agendar">
-            <a class="atalho atalho--principal" href="/agendar/">
-              <span class="atalho__icone" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3.5" y="5" width="17" height="15.5" rx="1"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></span>
-              <span class="atalho__texto">Agendar consulta<span class="atalho__proximo" data-proximo hidden></span></span>
-              <svg class="atalho__seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-            </a>
-          </li>
-        </ul>
-      </nav>
-      <!-- Menu da página inicial: os assuntos que não estão nos botões
-           acima. No celular, uma faixa logo abaixo do cabeçalho; no desktop,
+      <!-- Menu da página inicial: todos os assuntos menos o agendamento.
+           No celular, uma faixa logo abaixo do cabeçalho; no desktop,
            blocos da grade do herói. O ícone, o
            subtítulo e a seta só aparecem no desktop. -->
       <nav class="menu-inicio" aria-label="Mais assuntos">
         <div class="container">
           <ul class="menu-inicio__lista">
-            <li class="ir ir--consulta"><a href="/consulta/"><span class="atalho__icone" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="5" y="4" width="14" height="17" rx="1.5"/><path d="M9 3h6v3H9zM8.5 11h7M8.5 15h5"/></svg></span><span class="atalho__texto">Como é a consulta <span class="atalho__sub">Tempo para ouvir a sua história e um plano que faça sentido para você.</span></span><svg class="atalho__seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
-            <li class="ir ir--duvidas"><a href="/duvidas/"><span class="atalho__icone" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 5h16v11H9.5L5 20v-4H4z"/><path d="M8.5 10.5h.01M12 10.5h.01M15.5 10.5h.01" stroke-width="2.2" stroke-linecap="round"/></svg></span><span class="atalho__texto">Perguntas frequentes <span class="atalho__sub">Valor, reembolso, estacionamento e teleconsulta.</span></span><svg class="atalho__seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
-            <li class="ir ir--contato"><a href="/localizacao/"><span class="atalho__icone" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg></span><span class="atalho__texto">Localização e contato</span><svg class="atalho__seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+            <li class="ir ir--sobre"><a href="/sobre/"><span class="atalho__icone" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c.8-4 3.8-6 7.5-6s6.7 2 7.5 6"/></svg></span><span class="atalho__texto">Formação</span><svg class="atalho__seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+            <li class="ir ir--atuacao"><a href="/quando-procurar/"><span class="atalho__icone" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.3a2.5 2.5 0 0 1 4.8.9c0 1.7-2.4 2.2-2.4 3.8"/><path d="M12 17.2v.1"/></svg></span><span class="atalho__texto">Quando procurar<span class="atalho__extra"> um reumatologista</span> <span class="atalho__sub">Dores persistentes, doenças autoimunes, artrose, gota e outras condições.</span></span><svg class="atalho__seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+            <li class="ir ir--consulta"><a href="/consulta/"><span class="atalho__icone" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="5" y="4" width="14" height="17" rx="1.5"/><path d="M9 3h6v3H9zM8.5 11h7M8.5 15h5"/></svg></span><span class="atalho__texto"><span class="rotulo-longo">Como é a consulta</span><span class="rotulo-curto">Consulta</span> <span class="atalho__sub">Tempo para ouvir a sua história e um plano que faça sentido para você.</span></span><svg class="atalho__seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+            <li class="ir ir--duvidas"><a href="/duvidas/"><span class="atalho__icone" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 5h16v11H9.5L5 20v-4H4z"/><path d="M8.5 10.5h.01M12 10.5h.01M15.5 10.5h.01" stroke-width="2.2" stroke-linecap="round"/></svg></span><span class="atalho__texto"><span class="rotulo-longo">Perguntas frequentes</span><span class="rotulo-curto">Perguntas</span> <span class="atalho__sub">Valor, reembolso, estacionamento e teleconsulta.</span></span><svg class="atalho__seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+            <li class="ir ir--contato"><a href="/localizacao/"><span class="atalho__icone" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg></span><span class="atalho__texto"><span class="rotulo-longo">Localização e contato</span><span class="rotulo-curto">Localização</span></span><svg class="atalho__seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
           </ul>
         </div>
+      </nav>
+      <!-- Atalho da primeira tela. No celular, o herói vira uma coluna
+           única (foto, título e este botão de agendar) que cabe na primeira tela.
+           No desktop, os seis atalhos (estes e os do menu logo depois) viram os
+           blocos da grade do herói: cada <li class="ir ir--…"> tem o seu
+           lugar. Ver "Atalhos" e "Herói do desktop" em style.css. -->
+      <nav class="atalhos" aria-label="Navegação rápida">
+        <ul class="atalhos__lista">
+          <li class="ir ir--agendar">
+            <a class="atalho atalho--principal" href="/agendar/">
+              <span class="atalho__icone" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3.5" y="5" width="17" height="15.5" rx="1"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></span>
+              <span class="atalho__texto">Agendar consulta</span>
+              <svg class="atalho__seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </li>
+        </ul>
       </nav>
     </div>
   </section>
