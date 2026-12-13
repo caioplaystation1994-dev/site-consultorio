@@ -417,10 +417,11 @@ como as duas listas são subgrades da grade do herói no desktop, o desktop não
 mudou (conferido pixel a pixel em 1366 × 800). O texto acima sobre "três
 atalhos" descreve a versão anterior.
 
-**Página Formação (dezembro de 2026, pedido do Caio).** O título da página é
-só "Formação", sem rótulo acima e sem o nome (que já está na marca do
-cabeçalho e no título da aba). As duas listas da página se chamam "Atuação"
-e "Trajetória", para não repetir "Formação".
+**Página Formação (dezembro de 2026, pedido do Caio).** A página abre direto
+nas listas "Atuação" e "Formação", sem faixa de título e sem o nome (que já
+está na marca do cabeçalho e no título da aba). O título "Formação" continua
+no HTML, escondido (`.titulo-oculto`), porque leitores de tela e buscadores
+precisam de um título principal (`h1`).
 
 **Menu do cabeçalho (dezembro de 2026).** Ordem e nomes escolhidos pelo
 Caio: Formação · Quando procurar (com as doenças) · Como é a consulta ·

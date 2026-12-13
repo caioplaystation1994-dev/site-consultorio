@@ -283,6 +283,8 @@ h2.rotulo{margin-top:0}
   color:var(--tinta);margin-bottom:1.5rem;
 }
 .sobre__nome{margin-bottom:38px}
+/* Título que só leitores de tela e buscadores leem (página Formação). */
+.titulo-oculto{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
 .sobre__foto{margin:44px 0 0;max-width:none}
 .sobre__foto picture{display:block;border-radius:var(--raio);overflow:hidden}
 .sobre__foto img{display:block;width:100%;height:auto}
