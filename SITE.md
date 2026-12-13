@@ -794,8 +794,9 @@ do agendamento (o histórico está na seção 10).
   de agendar), ao lado do WhatsApp; gerado por `gerar.py` (`AGENDAR_FIXO`) e
   escondido quando o bloco do fim da página ou o rodapé aparecem.
 - Os tipos ficam em `TIPOS` no script: Primeira consulta, Retorno (sem custo
-  em até 60 dias da última consulta paga, `semCusto: true`) e Seguimento
-  (quando já passaram mais de 60 dias). As explicações que o paciente lê
+  em até 60 dias depois da primeira consulta ou de um seguimento,
+  `semCusto: true`) e Seguimento (reavaliação de quem já é paciente). O site
+  evita a expressão "consulta paga" (pedido do Caio). As explicações que o paciente lê
   ficam em `TIPOS` no `main.js`.
 - **Nenhum preço por escrito**, nem no site, nem na resposta do script, nem
   no evento ("particular"), nem no e-mail ao paciente. Decisão do Caio em
