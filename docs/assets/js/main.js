@@ -197,7 +197,7 @@
     // informado pelo WhatsApp antes da consulta e pode variar caso a caso.
     var TIPOS = {
       primeira:   { nome: 'Primeira consulta', info: 'Consulta particular, para quem ainda não é paciente.' },
-      retorno:    { nome: 'Retorno', info: '<strong>Sem custo</strong> quando é marcado em até 60 dias depois da primeira consulta ou de um seguimento, para mostrar exames ou ajustar o tratamento. Depois desse prazo, escolha Seguimento.' },
+      retorno:    { nome: 'Retorno', info: '<strong>Sem custo</strong> quando é marcado em até 60 dias. Após este prazo, escolha Seguimento.' },
       seguimento: { nome: 'Seguimento', info: 'Para quem já é paciente: reavaliação dos sintomas, dos exames e do tratamento.' }
     };
 
