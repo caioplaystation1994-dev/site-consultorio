@@ -880,7 +880,7 @@ a[href^="mailto:"],a[href^="tel:"]{overflow-wrap:anywhere}
   .selos{order:6}
   /* Com só o botão de agendar abaixo do título, sobra lugar para a foto
      mostrar mais do corpo (até a cintura, no celular comum). */
-  .retrato{aspect-ratio:auto;height:clamp(200px,34svh,420px);border-radius:0}
+  .retrato{aspect-ratio:auto;height:clamp(200px,38svh,440px);border-radius:0}
   .retrato img{object-position:50% 20%}  /* foto de jaleco */
 }
 @media (max-width:560px){
@@ -1110,14 +1110,6 @@ a[href^="mailto:"],a[href^="tel:"]{overflow-wrap:anywhere}
     transform:translateY(-3px);box-shadow:0 2px 4px rgba(28,38,51,.05),0 18px 36px rgba(28,38,51,.13);
   }
 }
-
-/* Item 14: próximo horário livre no bloco "Agendar consulta" da inicial,
-   preenchido por main.js com a mesma resposta que a agenda usa. */
-.atalho__proximo{
-  display:block;margin-top:5px;font-family:var(--sans);font-size:.875rem;font-weight:500;
-  line-height:1.35;letter-spacing:0;color:var(--ouro-claro);
-}
-.atalho__proximo[hidden]{display:none}
 
 /* Item 17: no celular, botão "Agendar consulta" fixo ao lado do WhatsApp nas
    páginas internas (gerado por fonte/gerar.py). Some quando o fim da página,

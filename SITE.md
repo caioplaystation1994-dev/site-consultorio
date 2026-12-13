@@ -409,10 +409,10 @@ Localização. Na faixa valem rótulos curtos (`.rotulo-curto`); nos blocos do
 desktop, os longos (`.rotulo-longo`: "Como é a consulta", "Perguntas
 frequentes", "Localização e contato"). Abaixo do título fica só o botão
 "Agendar consulta" (`nav.atalhos`), e a foto de jaleco cresceu
-(`height:clamp(200px,34svh,420px)`, `object-position:50% 20%`). O
+(`height:clamp(200px,38svh,440px)`, `object-position:50% 20%`). O
 subtítulo ("Investigação cuidadosa…") vem logo abaixo do título e antes do
-botão (pedido do Caio). O botão de agendar, com o próximo horário, segue na
-primeira tela em 390 × 664, 375 × 667 e 360 × 640; em 320 × 568 fica abaixo. No HTML, os cinco `li.ir` estão em `nav.menu-inicio`;
+botão (pedido do Caio). O botão de agendar não mostra mais o "Próximo
+horário" (também a pedido do Caio, dezembro de 2026) e segue na primeira tela em 390 × 664, 375 × 667, 360 × 640 e 320 × 568. No HTML, os cinco `li.ir` estão em `nav.menu-inicio`;
 como as duas listas são subgrades da grade do herói no desktop, o desktop não
 mudou (conferido pixel a pixel em 1366 × 800). O texto acima sobre "três
 atalhos" descreve a versão anterior.
@@ -804,9 +804,9 @@ do agendamento (o histórico está na seção 10).
   agenda" (arquivo `.ics` feito no navegador, função `convite`) e "Como
   chegar". A agenda já abria no primeiro dia livre.
 - **A resposta do script fica 2 minutos guardada na aba** (`sessionStorage`,
-  função `buscarAgenda`): a inicial usa a mesma resposta para mostrar
-  "Próximo horário" no bloco "Agendar consulta", e a página de agendar abre
-  mais rápido depois. Ao marcar uma consulta, a cópia é apagada.
+  função `buscarAgenda`): a página de agendar abre mais rápido ao voltar a
+  ela. (A inicial mostrava o "Próximo horário" no bloco "Agendar consulta";
+  isso saiu em dezembro de 2026, a pedido do Caio.) Ao marcar uma consulta, a cópia é apagada.
 - **Botão "Agendar consulta" fixo no celular** nas páginas internas (menos a
   de agendar), ao lado do WhatsApp; gerado por `gerar.py` (`AGENDAR_FIXO`) e
   escondido quando o bloco do fim da página ou o rodapé aparecem.
