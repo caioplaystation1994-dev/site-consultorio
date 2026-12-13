@@ -197,8 +197,8 @@
     // informado pelo WhatsApp antes da consulta e pode variar caso a caso.
     var TIPOS = {
       primeira:   { nome: 'Primeira consulta', info: 'Consulta particular, para quem ainda não é paciente.' },
-      retorno:    { nome: 'Retorno', info: '<strong>Sem custo</strong> quando é marcado em até 30 dias depois da última consulta paga, para mostrar exames ou ajustar o tratamento. Depois desse prazo, escolha Seguimento.' },
-      seguimento: { nome: 'Seguimento', info: 'Para quem já é paciente: reavaliação dos sintomas, dos exames e do tratamento, quando a última consulta paga foi há mais de 30 dias. Consulta particular.' }
+      retorno:    { nome: 'Retorno', info: '<strong>Sem custo</strong> quando é marcado em até 60 dias depois da última consulta paga, para mostrar exames ou ajustar o tratamento. Depois desse prazo, escolha Seguimento.' },
+      seguimento: { nome: 'Seguimento', info: 'Para quem já é paciente: reavaliação dos sintomas, dos exames e do tratamento, quando a última consulta paga foi há mais de 60 dias. Consulta particular.' }
     };
 
     var $ = function (id) { return document.getElementById(id); };
