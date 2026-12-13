@@ -417,7 +417,7 @@ a[href^="mailto:"],a[href^="tel:"]{overflow-wrap:anywhere}
 
 /* ---------- Chamada final ---------- */
 .chamada{background:var(--principal);color:var(--areia);padding:96px 64px;text-align:center;position:relative;border-radius:var(--raio)}
-.chamada h2{color:var(--areia)}
+.chamada h1,.chamada h2{color:var(--areia)}
 .chamada .rotulo{color:var(--ouro-claro)}
 .chamada .btn--verde{background:#fff;color:var(--principal);border-color:#fff}
 .chamada .btn--verde:hover,.chamada .btn--verde:focus-visible{background:var(--ouro-veu);border-color:var(--ouro-veu);color:var(--principal-escuro)}
@@ -475,7 +475,7 @@ a[href^="mailto:"],a[href^="tel:"]{overflow-wrap:anywhere}
    chamada final — que convidava a agendar logo abaixo de um formulário de
    agendamento, com os mesmos dois canais. */
 .chamada--agendar{text-align:left;padding:72px 64px}
-.chamada--agendar h2{margin:0 0 18px;text-wrap:balance}
+.chamada--agendar h1,.chamada--agendar h2{margin:0 0 18px;text-wrap:balance}
 .chamada--agendar .agendar__texto p{color:var(--tinta-clara);max-width:46ch;margin:0 0 16px}
 .chamada--agendar .agendar__nota{
   border-left-color:var(--ouro-claro);color:var(--tinta-clara);
