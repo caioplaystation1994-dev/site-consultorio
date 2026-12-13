@@ -240,6 +240,9 @@ h2.rotulo{margin-top:0}
 }
 .heroi__grade{display:grid;grid-template-columns:1.1fr .9fr;gap:76px;align-items:center}
 .heroi h1{margin-bottom:.4em;text-wrap:balance}
+/* "Reumatologista" sozinho na primeira linha, em mel: faz o papel do antigo
+   rótulo e evita quebras como "sua / saúde" no meio da frase. */
+.heroi__especialidade{display:block;color:var(--ouro)}
 .heroi__texto{font-size:var(--t-subtitulo);line-height:1.55;color:var(--tinta-media);max-width:52ch;margin-bottom:36px}
 .heroi__acoes{display:flex;flex-direction:column;align-items:flex-start;gap:14px;margin-bottom:42px}
 
@@ -868,7 +871,7 @@ a[href^="mailto:"],a[href^="tel:"]{overflow-wrap:anywhere}
   .menu-inicio{order:0;margin:0 -24px}  /* faixa de ponta a ponta, logo abaixo do cabeçalho */
   .menu-inicio{display:block;background:var(--branco);border-bottom:1px solid var(--linha)}
   .heroi .rotulo{order:4;margin:36px 0 10px;font-size:.8125rem}
-  .heroi__texto{order:5;margin:0 0 24px}
+  .heroi__texto{order:5;margin:32px 0 24px}  /* o espaço que antes vinha do rótulo */
   .heroi__acoes{display:none}
   .atalhos__lista{gap:6px}
   .atalho__extra{display:none}  /* "Quando procurar" numa linha só: o botão de agendar cabe na primeira tela */

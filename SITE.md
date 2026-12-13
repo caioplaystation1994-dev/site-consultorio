@@ -436,7 +436,7 @@ cartão (`#fan-positivo`) vê o bloco já revelado, sem a animação de entrada:
 
 **Desktop: primeira tela em blocos.** A
 primeira tela segue um exemplo que o Caio mandou: um cartão grande com o
-rótulo "Reumatologista", título, texto, "Formação" e
+título, texto, "Formação" e
 o retrato de terno; ao lado, "Agendar consulta" (escuro) e "Localização e
 contato" (dourado); embaixo, "Quando procurar um reumatologista", "Como é a
 consulta" e "Perguntas frequentes", com subtítulo. São os
@@ -561,7 +561,9 @@ Regras combinadas em dezembro de 2026, depois de uma revisão completa do site:
   doenças, com "Reumatologista na Av. Paulista, São Paulo/SP." (ou "em São
   Paulo/SP.", se faltar espaço).
 - **"Reumatologista" escrito no texto visível,** não só no título da aba: no
-  rótulo da primeira tela, no título de Quando procurar ("Quando procurar um
+  título da primeira tela ("Reumatologista focado na sua saúde e qualidade de
+  vida.", com "Reumatologista" sozinho na primeira linha, em mel, no lugar do
+  antigo rótulo), no título de Quando procurar ("Quando procurar um
   reumatologista"), no subtítulo da marca ("Reumatologia · Doenças autoimunes
   e saúde osteomuscular") e no registro do rodapé.
 - **Cada lugar com um nome só,** o do menu: Formação, Quando procurar, Como é
