@@ -469,6 +469,21 @@ DOI e link do PubMed, mais o aviso de que o conteúdo não substitui a consulta
 e a data da revisão do texto. Ao criar uma página nova, siga o mesmo roteiro e
 revise o texto a cada um ou dois anos.
 
+**Textos curtos e sem jargão (dezembro de 2026).** A pedido do Caio, as 15
+páginas foram enxugadas (cerca de 1.400 a 1.800 caracteres de texto cada):
+poucos nomes de remédios (só os mais conhecidos, como metotrexato,
+hidroxicloroquina, alopurinol, colchicina), nada de siglas de classes de
+imunobiológicos, exames citados pelo nome comum e listas de 3 a 5 itens.
+Mantêm-se sempre os sinais de urgência (perda súbita da visão nas vasculites
+e no Behçet, sinais de alerta da coluna, crise renal da esclerose sistêmica,
+fraqueza rápida nas miosites), os links entre doenças relacionadas, o aviso,
+as referências e a assinatura. Ao escrever uma página nova, siga esse tamanho.
+
+**Quando procurar: recado sobre o FAN.** Logo abaixo da abertura há um
+destaque (`.secao__destaque`) explicando que FAN positivo, sozinho, não
+confirma lúpus nem outra doença autoimune, com link para o cartão
+`#fan-positivo`.
+
 **Cabeçalho que encolhe (dezembro de 2026).** Ao rolar, o cabeçalho passa de
 92 para 70 px no computador e de 76 para 62 px no celular, com o logo menor.
 O `main.js` usa dois limites (encolhe depois de 40 px de rolagem, volta antes
@@ -761,6 +776,15 @@ do agendamento (o histórico está na seção 10).
   de consulta, dia e horário (calendário); dados do paciente; confirmação.
   O código está em `docs/assets/js/main.js` (bloco "Agenda em etapas") e o
   visual no fim de `docs/assets/css/style.css`.
+- O título da página é "Agendar consulta de reumatologia". Abaixo do
+  calendário, `.ag-modalidade` avisa que **os horários são presenciais** e
+  que a teleconsulta se combina pelo WhatsApp (a agenda não marca vídeo).
+- **No celular (até 900 px)** a agenda vem logo depois do título e da frase
+  de abertura; a nota de confirmação e o botão do WhatsApp descem para baixo
+  dela (`display:contents` na coluna de texto + `order`), e o botão
+  flutuante do WhatsApp some nesta página. Assim o atalho "Próximo livre"
+  aparece na primeira tela (390 × 664 e 375 × 667). No computador nada muda:
+  texto e WhatsApp à esquerda, agenda à direita.
 - Os horários livres e a marcação vêm de um **Apps Script**,
   `agenda-google.gs` na raiz deste repositório, instalado como projeto
   **"Agenda do site"** em script.google.com, na conta Google do consultório.
