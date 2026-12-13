@@ -124,6 +124,13 @@ h2.rotulo{margin-top:0}
   background:var(--ouro-medio);border-radius:50%;
 }
 .secao__intro p{color:var(--tinta-media);font-size:var(--t-corpo);line-height:1.6;margin-bottom:0;max-width:66ch}
+/* Recado curto logo abaixo da abertura (ex.: o que é FAN positivo). */
+.secao__intro p.secao__destaque{
+  margin-top:20px;padding:14px 18px;border-left:3px solid var(--ouro);border-radius:0 var(--raio-ctrl) var(--raio-ctrl) 0;
+  background:var(--ouro-veu);font-size:var(--t-auxiliar);color:var(--tinta-media);
+}
+.secao__destaque strong{color:var(--tinta);font-weight:600}
+.secao__destaque a{color:var(--tinta);font-weight:600;text-decoration-color:var(--ouro);text-underline-offset:3px}
 
 /* Filete duplo decorativo */
 
@@ -558,6 +565,18 @@ a[href^="mailto:"],a[href^="tel:"]{overflow-wrap:anywhere}
   .chamada--agendar{padding:48px 26px}
   .agendar{grid-template-columns:1fr;gap:36px}
   .agendar__texto p{max-width:none}
+  /* Empilhado, a agenda vem logo depois do título e da frase de abertura;
+     a nota e o WhatsApp descem para baixo dela. display:contents solta os
+     filhos da coluna de texto no grid, e "order" os reordena. */
+  .agendar{gap:0}
+  .agendar__texto{display:contents}
+  .agendar__form{order:1;margin-top:10px}
+  .chamada--agendar .agendar__nota{order:2;margin-top:28px}
+  .agendar__alternativa{order:3;margin-top:24px;max-width:none}
+  .chamada.chamada--agendar{padding-top:30px}
+  /* O WhatsApp já está logo abaixo da agenda; o botão flutuante só cobriria
+     o calendário e o atalho do próximo horário. */
+  body:has(#agendar) .zap{display:none}
 }
 @media (max-width:560px){
   .agendar__form{grid-template-columns:1fr;padding:24px;gap:18px}
@@ -947,6 +966,13 @@ a[href^="mailto:"],a[href^="tel:"]{overflow-wrap:anywhere}
   margin-top:-6px;font-family:var(--sans);font-size:var(--t-auxiliar);line-height:1.5;color:var(--tinta-suave);
 }
 .ag-tipo-info strong{font-weight:600;color:var(--tinta)}
+/* Diz que a agenda é presencial e leva a teleconsulta para o WhatsApp. */
+.agendar__form.ag p.ag-modalidade{
+  margin-top:-4px;padding:10px 12px;border-radius:var(--raio-ctrl);background:var(--ouro-veu);
+  font-family:var(--sans);font-size:var(--t-auxiliar);line-height:1.5;color:var(--tinta-media);
+}
+.ag-modalidade strong{font-weight:600;color:var(--tinta)}
+.ag-modalidade a{color:var(--tinta);font-weight:600;text-decoration-color:var(--ouro);text-underline-offset:3px}
 
 /* Rótulos de seção */
 .ag-rotulo,.agendar__form.ag p.ag-rotulo{
