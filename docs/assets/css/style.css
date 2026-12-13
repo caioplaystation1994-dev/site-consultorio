@@ -626,17 +626,28 @@ a[href^="mailto:"],a[href^="tel:"]{overflow-wrap:anywhere}
 }
 .tela-voltar svg{width:20px;height:20px}
 .menu-inicio__lista{
-  list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);
+  list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);
   border-left:1px solid var(--linha);
 }
 .menu-inicio__lista a{
-  display:flex;align-items:center;justify-content:center;min-height:48px;padding:6px;
+  display:flex;align-items:center;justify-content:center;min-height:52px;padding:6px 4px;
   border-right:1px solid var(--linha);text-align:center;
   font-family:var(--sans);font-size:.875rem;font-weight:600;line-height:1.15;
   color:var(--tinta);text-decoration:none;transition:var(--transicao);
 }
 .menu-inicio__lista a:hover,.menu-inicio__lista a:focus-visible,.menu-inicio__lista a:active{background:var(--ouro-veu);color:var(--ouro)}
 .menu-inicio__lista .atalho__icone,.menu-inicio__lista .atalho__seta{display:none}
+/* Na faixa do celular (5 itens lado a lado) vale o rótulo curto; nos blocos
+   do desktop, o longo. */
+.rotulo-curto{display:none}
+@media (max-width:760px){
+  .rotulo-longo{display:none}
+  .rotulo-curto{display:inline}
+  .menu-inicio__lista a{font-size:.8125rem;padding:6px 2px}
+}
+@media (max-width:360px){
+  .menu-inicio__lista a{font-size:.75rem}
+}
 .nav a[aria-current="page"]{color:var(--ouro)}
 .nav a[aria-current="page"]::after{transform:scaleX(1)}
 .nav a.btn[aria-current="page"]{color:#fff}  /* o botão Agendar continua branco na página de agendar */
@@ -863,8 +874,10 @@ a[href^="mailto:"],a[href^="tel:"]{overflow-wrap:anywhere}
   .atalho__extra{display:none}  /* "Quando procurar" numa linha só: o botão de agendar cabe na primeira tela */
   .atalho{min-height:50px;padding:8px 20px}
   .selos{order:6}
-  .retrato{aspect-ratio:auto;height:clamp(200px,32svh,300px);border-radius:0}
-  .retrato img{object-position:50% 14%}  /* foto de jaleco: rosto e peito */
+  /* Com só o botão de agendar abaixo do título, sobra lugar para a foto
+     mostrar mais do corpo (até a cintura, no celular comum). */
+  .retrato{aspect-ratio:auto;height:clamp(240px,46svh,460px);border-radius:0}
+  .retrato img{object-position:50% 20%}  /* foto de jaleco */
 }
 @media (max-width:560px){
   .container{padding:0 20px}

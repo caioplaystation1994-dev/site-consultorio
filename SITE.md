@@ -402,6 +402,20 @@ No celular, a inicial mostra o herói com um menu logo abaixo do cabeçalho
 a consulta", "Perguntas frequentes" e "Localização e contato". A ideia veio de
 luiz-adsuara.com.br, que o Caio mandou como exemplo.
 
+**Inicial do celular, versão de dezembro de 2026 (pedido do Caio).** Formação
+e Quando procurar saíram dos botões grandes e foram para a faixa de cima, que
+agora tem cinco itens: Formação · Quando procurar · Consulta · Perguntas ·
+Localização. Na faixa valem rótulos curtos (`.rotulo-curto`); nos blocos do
+desktop, os longos (`.rotulo-longo`: "Como é a consulta", "Perguntas
+frequentes", "Localização e contato"). Abaixo do título fica só o botão
+"Agendar consulta" (`nav.atalhos`), e a foto de jaleco cresceu
+(`height:clamp(240px,46svh,460px)`, `object-position:50% 20%`) para mostrar
+até a cintura. O botão de agendar segue na primeira tela em 390 × 664,
+375 × 667 e 360 × 640. No HTML, os cinco `li.ir` estão em `nav.menu-inicio`;
+como as duas listas são subgrades da grade do herói no desktop, o desktop não
+mudou (conferido pixel a pixel em 1366 × 800). O texto acima sobre "três
+atalhos" descreve a versão anterior.
+
 **Menu do cabeçalho (dezembro de 2026).** Ordem e nomes escolhidos pelo
 Caio: Formação · Quando procurar (com as doenças) · Como é a consulta ·
 Perguntas frequentes · Localização · Agendar. Não há "Início": o logo já leva
