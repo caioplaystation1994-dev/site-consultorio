@@ -866,7 +866,7 @@ a[href^="mailto:"],a[href^="tel:"]{overflow-wrap:anywhere}
   .heroi__grade{display:flex;flex-direction:column;align-items:stretch;gap:0}
   .heroi__grade > div:first-child{display:contents}
   .heroi__retrato{order:1;max-width:none;margin:0 -24px 18px}  /* anula a margem do .container */
-  .heroi h1{order:2;font-size:1.875rem;line-height:1.12;margin-bottom:10px}
+  .heroi h1{order:2;font-size:1.625rem;line-height:1.15;margin-bottom:10px}
   .atalhos{display:block;order:3}
   .menu-inicio{order:0;margin:0 -24px}  /* faixa de ponta a ponta, logo abaixo do cabeçalho */
   .menu-inicio{display:block;background:var(--branco);border-bottom:1px solid var(--linha)}
